@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimos Campeones de LOL</title>
+
+    <style>
+        /* 1. FONDO DEL DOCUMENTO Y ESTILOS GENERALES */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            /* Un fondo degradado oscuro estilo Hextech */
+            background: linear-gradient(135deg, #091420 0%, #0a0e13 100%);
+            color: #f0f2f5;
+            min-height: 100vh;
+        }
+
+        /* Contenedor principal centrado */
+        .contenedor {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Título principal en dorado */
+        h2 {
+            text-align: center;
+            color: #c8aa6e; /* Dorado característico de LoL */
+            font-size: 2.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 40px;
+        }
+
+        /* 2. REJILLA PARA MOSTRAR LOS CAMPEONES EN FILA/COLUMNA */
+        .contenido-principal {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        /* Tarjeta de cada campeón */
+        .campeon {
+            background-color: #121a23;
+            border: 1px solid #32281e;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .campeon:hover {
+            transform: translateY(-5px);
+            border-color: #c8aa6e; /* El borde brilla al pasar el mouse */
+        }
+
+        /* 3. IMÁGENES MÁS PEQUEÑAS Y CON BORDE */
+        .campeon img {
+            width: 100%;
+            height: 220px;         /* Limitamos la altura para que no sean gigantes */
+            object-fit: cover;     /* Recorta la imagen limpiamente sin deformarla */
+            border-bottom: 3px solid #c8aa6e; /* Borde dorado inferior */
+        }
+
+        /* Cuerpo de texto de la tarjeta */
+        .contenido {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .contenido h3 {
+            margin: 0 0 10px 0;
+            color: #f0e6d2;
+            font-size: 1.6rem;
+        }
+
+        .contenido p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #a0aab5;
+            margin-bottom: 20px;
+            flex-grow: 1; /* Empuja el botón hacia abajo para que se alineen */
+        }
+
+        .contenido span {
+            color: #c8aa6e;
+            font-weight: bold;
+        }
+
+        /* Botón estilizado */
+        .boton {
+            display: block;
+            text-align: center;
+            background-color: #1e2328;
+            color: #c8aa6e;
+            text-decoration: none;
+            padding: 12px;
+            border: 1px solid #c8aa6e;
+            border-radius: 4px;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .boton:hover {
+            background-color: #c8aa6e;
+            color: #121a23;
+        }
+    </style>
+    </head>
+<body>
+    <div class="contenedor">
+        <h2>Últimos Campeones de League of Legends</h2>
+        <main class="contenido-principal">
+
+            <article class="campeon">
+                <img src="./rsc/img/Sylas_0.jpg" alt="Sylas" />
+                <div class="contenido">
+                    <h3>Sylas</h3>
+                    <p>
+                        Convirtió sus cadenas en sus armas. Ahora hará lo propio con sus definitivas. Que comience la revolución: Sylas ya está disponible.
+                    </p>
+                    <p>Publicado: <span>HACE 4 MESES</span></p>
+                    <a href="#" class="boton">Leer más</a>
+                </div>
+            </article>
+
+            <article class="campeon">
+                <img src="./rsc/img/Neeko_0.jpg" alt="Neeko" />
+                <div class="contenido">
+                    <h3>Neeko</h3>
+                    <p>
+                        POR RIOT COOBEN ¡Tantas cosas que ver, tantos campeones que ser! Transfórmate en alguien nuevo: Neeko ya está disponible.
+                    </p>
+                    <p>Publicado: <span>HACE 6 MESES</span></p>
+                    <a href="#" class="boton">Leer más</a>
+                </div>
+            </article>
+
+            <article class="campeon">
+                <img src="./rsc/img/Nunu_0.jpg" alt="Nunu" />
+                <div class="contenido">
+                    <h3>Nunu</h3>
+                    <p>
+                        POR RIOT COOBEN Un mundo mágico para un niño y su mejor amigo yeti. Es tiempo de salir a tener aventuras. Nunu y Willump ya están disponibles.
+                    </p>
+                    <p>Publicado: <span>HACE 9 MESES</span></p>
+                    <a href="#" class="boton">Leer más</a>
+                </div>
+            </article>
+
+        </main>
+    </div> 
+</body>
+</html>

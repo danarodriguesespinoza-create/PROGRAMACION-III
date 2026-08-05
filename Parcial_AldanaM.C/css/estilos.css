@@ -1,0 +1,316 @@
+/* ==========================================================================
+   Estilos Globales y Tipografía (Paleta B - Cédula Impar)
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; /* Requerido Paleta B */
+    color: #333333; /* Requerido Paleta B */
+    line-height: 1.6;
+    background-color: #fafafa;
+}
+
+/* ==========================================================================
+   Animaciones (@keyframes)
+   ========================================================================== */
+@keyframes aparecer {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================================================
+   Estructura Header y Navegación (Flexbox)
+   ========================================================================== */
+.header-principal {
+    background-color: #1B5E20; /* Primario Paleta B */
+    color: #FFFFFF;
+}
+
+.nav-contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #1B5E20; /* Primario Paleta B */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.nav-enlaces {
+    display: flex;
+    list-style: none;
+}
+
+.nav-enlaces li {
+    margin-left: 15px;
+}
+
+.nav-enlaces a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+/* Pseudo-clase Hover con Transición al Acento Impar */
+.nav-enlaces a:hover {
+    background-color: #FF8F00; /* Color de Acento Paleta B */
+}
+
+/* Hero Section */
+.hero-contenido {
+    padding: 60px 5%;
+    max-width: 900px;
+}
+
+.hero-contenido h1 {
+    font-size: 32px; /* Requerido Paleta B */
+    color: #FFFFFF; /* Requerido Paleta B */
+    margin-bottom: 20px;
+    /* Aplicación de la Animación */
+    animation: aparecer 2s ease forwards;
+}
+
+.hero-contenido p {
+    font-size: 16px; /* Requerido Paleta B */
+    color: #E8F5E9; /* Ajustado para contraste óptimo sobre fondo verde */
+    text-align: justify;
+}
+
+/* ==========================================================================
+   Componentes Comunes y Secciones
+   ========================================================================== */
+.seccion-contenedor {
+    padding: 60px 5%;
+}
+
+.bg-gris {
+    background-color: #f4f6f4;
+}
+
+h2 {
+    font-size: 24px; /* Requerido Paleta B */
+    color: #1B5E20; /* Primario Paleta B */
+    margin-bottom: 30px;
+    position: relative;
+    padding-left: 20px;
+}
+
+/* Pseudo-elemento ::before decorativo usando el acento naranja */
+h2::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 15%;
+    height: 70%;
+    width: 6px;
+    background-color: #FF8F00; /* Color de Acento Paleta B */
+    border-radius: 2px;
+}
+
+/* ==========================================================================
+   Sección Agenda (Tabla)
+   ========================================================================== */
+.tabla-responsiva {
+    overflow-x: auto;
+}
+
+.tabla-agenda {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.tabla-agenda th, .tabla-agenda td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 16px;
+}
+
+.tabla-agenda th {
+    background-color: #1B5E20; /* Primario Paleta B */
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* Pseudo-clase :nth-child(even) para filas alternas */
+.tabla-agenda tbody tr:nth-child(even) {
+    background-color: #f9fbf9;
+}
+
+/* ==========================================================================
+   Sección Expositores (CSS Grid de 3 Columnas)
+   ========================================================================== */
+.grid-expositores {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 15px;
+}
+
+.tarjeta {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 1px solid #e0e0e0;
+}
+
+.marcador-color {
+    height: 120px;
+    background-color: #1B5E20; /* Primario Paleta B */
+}
+
+/* Variación sutil de color para diseño armónico en tonos verdes */
+.grid-expositores .tarjeta:nth-child(even) .marcador-color {
+    background-color: #2E7D32;
+}
+
+.tarjeta-cuerpo {
+    padding: 20px;
+}
+
+.tarjeta-cuerpo h3 {
+    font-size: 18px;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+.tarjeta-cuerpo .especialidad {
+    font-size: 14px;
+    color: #666666;
+}
+
+/* ==========================================================================
+   Sección Inscripción (Formulario)
+   ========================================================================== */
+.formulario-inscripcion {
+    max-width: 600px;
+    background-color: #FFFFFF;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border: 1px solid #e0e0e0;
+    margin: 0 auto;
+}
+
+.grupo-formulario {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.grupo-formulario label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #333333;
+}
+
+.grupo-formulario input,
+.grupo-formulario select {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Pseudo-clase :focus con el color de acento de la Paleta B (Naranja) */
+.grupo-formulario input:focus,
+.grupo-formulario select:focus {
+    outline: none;
+    border-color: #FF8F00; /* Color de Acento Paleta B */
+    box-shadow: 0 0 0 3px rgba(255, 143, 0, 0.2);
+}
+
+.btn-enviar {
+    width: 100%;
+    padding: 14px;
+    background-color: #FF8F00; /* Color de Acento Paleta B */
+    color: #FFFFFF;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-enviar:hover {
+    background-color: #1B5E20; /* Cambia al fondo principal en hover */
+}
+
+/* ==========================================================================
+   Pie de Página
+   ========================================================================== */
+.footer-principal {
+    background-color: #333333;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px 5%;
+    font-size: 14px;
+}
+
+/* ==========================================================================
+   Diseño Responsivo (Media Query < 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .nav-contenedor {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo {
+        margin-bottom: 15px;
+    }
+
+    .nav-enlaces {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-enlaces li {
+        margin: 5px 0;
+        width: 100%;
+    }
+
+    .nav-enlaces a {
+        display: block;
+        width: 100%;
+    }
+
+    .grid-expositores {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero-contenido h1 {
+        font-size: 28px;
+    }
+    
+    .formulario-inscripcion {
+        padding: 20px;
+    }
+}

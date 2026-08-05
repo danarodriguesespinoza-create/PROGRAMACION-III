@@ -1,0 +1,49 @@
+html{
+    box-sizing: border-box;
+}
+body{
+    padding: 0;
+    margin: 0;
+}
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-color: 
+    whitesmoke;
+    position: relative;
+}
+.slider{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.slider .slide{
+    width: 33%;
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: 0.5s ease-in-out;
+    text-align: center;
+    position: relative;
+}
+.slider .slide:hover{
+    width: 100%;
+}
+.s1{
+    background-image: url(../rsc/imag/Kaisa_0.jpg);
+}
+.s2{
+    background-image:url(../rsc/imag/Orianna_0.jpg) ;
+}
+.s3{
+    background-image:url(../rsc/imag/Pyke_0.jpg) ;
+}
+.s4{
+    background-image: url(../rsc/imag/Zoe_0.jpg);
+}

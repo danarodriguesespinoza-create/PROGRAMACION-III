@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expo Tech Morales 2026</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado de Navegación -->
+    <header class="header-principal">
+        <nav class="nav-contenedor">
+            <div class="logo">Expo Tech Morales 2026</div>
+            <ul class="nav-enlaces">
+                <li><a href="#agenda">Agenda</a></li>
+                <li><a href="#expositores">Expositores</a></li>
+                <li><a href="#inscripcion">Inscripción</a></li>
+            </ul>
+        </nav>
+        <div class="hero-contenido">
+            <h1>Expo Tech Morales 2026</h1>
+            <p>Bienvenidos al epicentro de la innovación y el desarrollo tecnológico universitario de la Universidad Castro Carazo. Un espacio diseñado para compartir conocimientos de frontera, explorar las últimas tendencias en ingeniería del software y conectar con mentes creativas del sector. Acompáñanos en este recorrido transformador hacia el futuro digital.</p>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+        
+        <!-- Sección Agenda -->
+        <section id="agenda" class="seccion-contenedor">
+            <h2>Cronograma de Actividades</h2>
+            <div class="tabla-responsiva">
+                <table class="tabla-agenda">
+                    <thead>
+                        <tr>
+                            <th>Hora</th>
+                            <th>Actividad</th>
+                            <th>Sala / Auditorio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>08:00 AM - 09:30 AM</td>
+                            <td>Conferencia: Arquitectura Limpia y Patrones de Diseño</td>
+                            <td>Auditorio Principal</td>
+                        </tr>
+                        <tr>
+                            <td>10:00 AM - 11:30 AM</td>
+                            <td>Taller Práctico: Optimización Avanzada en SQL Server</td>
+                            <td>Laboratorio de Cómputo 2</td>
+                        </tr>
+                        <tr>
+                            <td>01:00 PM - 02:30 PM</td>
+                            <td>Panel: El Futuro de la Inteligencia Artificial en el Desarrollo</td>
+                            <td>Sala de Conferencias A</td>
+                        </tr>
+                        <tr>
+                            <td>03:00 PM - 04:30 PM</td>
+                            <td>Masterclass: Control de Versiones con Git y GitHub</td>
+                            <td>Laboratorio de Cómputo 1</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sección Expositores -->
+        <section id="expositores" class="seccion-contenedor bg-gris">
+            <h2>Nuestros Expositores</h2>
+            <div class="grid-expositores">
+                <!-- Tarjeta 1 -->
+                <article class="tarjeta">
+                    <div class="marcador-color"></div>
+                    <div class="tarjeta-cuerpo">
+                        <h3>Ing. Carlos Mendoza</h3>
+                        <p class="especialidad">Especialista en C# y Cloud Architecture</p>
+                    </div>
+                </article>
+                <!-- Tarjeta 2 -->
+                <article class="tarjeta">
+                    <div class="marcador-color"></div>
+                    <div class="tarjeta-cuerpo">
+                        <h3>Dra. Elena Rostova</h3>
+                        <p class="especialidad">Investigadora en Inteligencia Artificial</p>
+                    </div>
+                </article>
+                <!-- Tarjeta 3 -->
+                <article class="tarjeta">
+                    <div class="marcador-color"></div>
+                    <div class="tarjeta-cuerpo">
+                        <h3>MSc. Jorge Alfaro</h3>
+                        <p class="especialidad">Administrador de Base de Datos y Big Data</p>
+                    </div>
+                </article>
+                <!-- Tarjeta 4 -->
+                <article class="tarjeta">
+                    <div class="marcador-color"></div>
+                    <div class="tarjeta-cuerpo">
+                        <h3>Ing. Sofía Herrera</h3>
+                        <p class="especialidad">Desarrolladora Frontend Senior</p>
+                    </div>
+                </article>
+                <!-- Tarjeta 5 -->
+                <article class="tarjeta">
+                    <div class="marcador-color"></div>
+                    <div class="tarjeta-cuerpo">
+                        <h3>Ing. Esteban Quirós</h3>
+                        <p class="especialidad">Experto en Ciberseguridad y Redes</p>
+                    </div>
+                </article>
+                <!-- Tarjeta 6 -->
+                <article class="tarjeta">
+                    <div class="marcador-color"></div>
+                    <div class="tarjeta-cuerpo">
+                        <h3>MSc. Lucía Méndez</h3>
+                        <p class="especialidad">Consultora en Metodologías Ágiles</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección Inscripción -->
+        <section id="inscripcion" class="seccion-contenedor">
+            <h2>Formulario de Inscripción</h2>
+            <form class="formulario-inscripcion" action="#" method="POST">
+                <div class="grupo-formulario">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Escriba sus dos nombres y apellidos">
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="telefono">Teléfono Celular (8 dígitos):</label>
+                    <input type="tel" id="telefono" name="telefono" required pattern="[0-9]{8}" placeholder="88888888">
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="talleres">Seleccione el Taller de Interés:</label>
+                    <select id="talleres" name="talleres" required>
+                        <option value="">-- Seleccione una opción --</option>
+                        <option value="sql">Optimización Avanzada en SQL Server</option>
+                        <option value="git">Control de Versiones con Git y GitHub</option>
+                        <option value="arquitectura">Arquitectura Limpia en Java y C#</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-enviar">Completar Registro</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="footer-principal">
+        <p>Organizadora: <strong>Aldana Morales Carrera</strong> | &copy; 2026 - Universidad Castro Carazo</p>
+    </footer>
+
+</body>
+</html>
