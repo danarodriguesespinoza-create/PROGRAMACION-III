@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parte 2 Flexbox</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; background-color: #f4f4f6; }
+
+        /* --- Navegación --- */
+        nav { 
+            display: flex;                 /* Tarea 1 */
+            justify-content: space-between; /* Tarea 1 */
+            align-items: center;            /* Tarea 1 */
+            background-color: #1c1c1e;     /* Tarea 2: Fondo oscuro */
+            padding: 15px 24px;            /* Tarea 2: Padding apropiado */
+        }
+
+        nav .logo { 
+            color: #fff;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        nav ul { 
+            list-style: none; /* Tarea 3: Eliminar estilos de lista */
+            display: flex;    /* Tarea 3: En fila */
+            gap: 20px;        /* Tarea 3: Separación */
+        }
+
+        nav ul li a { 
+            color: #eaeaea;       /* Tarea 4: Color claro */
+            text-decoration: none; /* Tarea 4: Sin subrayado */
+            font-size: 16px;
+            transition: color 0.2s ease;
+        }
+
+        /* Tarea 4: Pequeño efecto al pasar el cursor */
+        nav ul li a:hover {
+            color: #007bff;
+        }
+
+        /* --- Galería --- */
+        .galeria { 
+            display: flex;       /* Tarea 5 */
+            flex-wrap: wrap;     /* Tarea 5 */
+            gap: 20px;           /* Tarea 5 */
+        }
+
+        .tarjeta { 
+            flex: 1 1 220px;     /* Tarea 6: Flex grow, shrink y basis */
+            border: 1px solid #ccc;
+            padding: 20px;
+            background-color: #fdfdfd; /* Fondo claro/grisáceo */
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .tarjeta h3 { 
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .tarjeta p { 
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Tarea 7: Colocar la tarjeta destacada al inicio visualmente */
+        .tarjeta.destacado { 
+            order: -1; /* Al usar un valor menor que 0 (como -1), se posiciona antes que las demás */
+            background-color: #e6f7ff;
+            border-color: #91d5ff;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">MiSitio</div>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Portafolio</a></li>
+            <li><a href="#">Servicios</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main style="padding: 24px;">
+        <h2 style="margin-bottom: 16px;">Galería de proyectos</h2>
+        <div class="galeria">
+            <div class="tarjeta"><h3>Proyecto A</h3><p>Aplicación web con PHP y MySQL.</p></div>
+            <div class="tarjeta"><h3>Proyecto B</h3><p>API REST documentada con JSON.</p></div>
+            <div class="tarjeta"><h3>Proyecto C</h3><p>Sitio responsive con HTML y CSS.</p></div>
+            <div class="tarjeta"><h3>Proyecto D</h3><p>Dashboard con Chart.js y Fetch API.</p></div>
+            <div class="tarjeta">zdstacado"><h3>Proyecto E</h3><p>CRUD completo con PDO y sesiones.</p></div>
+        </div>
+    </main>
+</body>
+</html>

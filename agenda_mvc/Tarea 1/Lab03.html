@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parte 3 CSS Grid y Mobile-First</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: Arial, sans-serif; min-height: 100vh; }
+
+        /* Móvil: una columna (Base) */
+        .pagina {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-areas:
+                "encabezado"
+                "sidebar"
+                "contenido"
+                "ads"
+                "pie";
+            gap: 12px;
+            padding: 12px;
+        }
+
+        /* Tarea 1: Asignar valores de grid-area correspondientes */
+        header { grid-area: encabezado; background: #1C1C1E; color: #fff; padding: 16px; }
+        nav { grid-area: sidebar; background: #f0f0f0; padding: 16px; }
+        main { grid-area: contenido; background: #fff; padding: 16px; border: 1px solid #ddd; }
+        aside.ads { grid-area: ads; background: #f7f7f7; padding: 16px; border: 1px dashed #bbb; }
+        footer { grid-area: pie; background: #333; color: #fff; padding: 12px; text-align: center; }
+
+        /* Tarea 4: Estilos de la cuadrícula interna de proyectos */
+        .proyectos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 12px;
+            margin-top: 16px;
+        }
+
+        .proyectos div {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* Tarea 5: COMENTARIO BREVE SOBRE AUTO-FIT:
+           Cuando hay 5 elementos, 'auto-fit' calcula cuántas columnas de mínimo 180px caben en el ancho actual. 
+           Si el espacio se expande, genera tantas columnas como quepan y estira los 5 elementos para ocupar todo el ancho.
+           Si el espacio disminuye, los elementos que no quepan saltarán automáticamente a una nueva fila inferior,
+           reorganizándose de manera fluida y completamente responsive sin necesidad de un media query adicional. */
+
+        /* Tarea 2: Breakpoint Tablet (768px) */
+        @media (min-width: 768px) {
+            .pagina {
+                grid-template-columns: 200px 1fr; /* Dos columnas */
+                grid-template-areas:
+                    "encabezado encabezado"
+                    "sidebar contenido"
+                    "ads contenido"
+                    "pie pie";
+            }
+        }
+
+        /* Tarea 3: Breakpoint Desktop (1024px) */
+        @media (min-width: 1024px) {
+            .pagina {
+                grid-template-columns: 260px 1fr 180px; /* Tres columnas */
+                grid-template-areas:
+                    "encabezado encabezado encabezado"
+                    "sidebar contenido ads"
+                    "pie pie pie";
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="pagina">
+        <header><h1>Mi Portafolio</h1></header>
+        <nav>
+            <h3>Menú</h3>
+            <ul style="list-style: none; margin-top:8px;">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Proyectos</a></li>
+                <li><a href="#">Acerca</a></li>
+            </ul>
+        </nav>
+        <main>
+            <h2>Bienvenido</h2>
+            <p>Este es el área de contenido principal. Aquí se mostrarán los proyectos, artículos y demás información relevante del portafolio.</p>
+            
+            <div class="proyectos">
+                <div>Proyecto 1</div>
+                <div>Proyecto 2</div>
+                <div>Proyecto 3</div>
+                <div>Proyecto 4</div>
+                <div>Proyecto 5</div>
+            </div>
+        </main>
+        <aside class="ads">
+            <h3>Notas</h3>
+            <p>Espacio adicional para enlaces, avisos o información breve.</p>
+        </aside>
+        <footer><p>IN3014 Programación de Computadoras III 2026</p></footer>
+    </div>
+</body>
+</html>
